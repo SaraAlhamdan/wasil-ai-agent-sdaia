@@ -95,8 +95,8 @@ In the saved evaluation, GC-42 correctly abstained; GC-30 failed to retrieve the
 
 ## Training-program attribution
 
-Developed during **Building AI Agent Systems** at **SDAIA Academy**, using the AE-203 training labs and the Wasil student activities prepared by Meaad Almarri. Project-specific work includes the versioned instructions, four-step workflow limit, selected abstention threshold of 6, two custom evaluation cases and the cumulative notebook.
+Developed during **Building AI Agent Systems** at **SDAIA Academy**, using the AE-203 training labs and the Wasil student activities. Project-specific work includes the versioned instructions, four-step workflow limit, selected abstention threshold of 6, two custom evaluation cases and the cumulative notebook.
 
-Course resources: [AE-203](https://github.com/SDAIAAcademy/ae-203) · [Wasil student labs](https://almiyead-rgb.github.io/wasil-ae203-student-labs/#start).
+Course resources: [AE-203](https://github.com/SDAIAAcademy/ae-203).
 
 Training-program reference: [SDAIA Academy on GitHub](https://github.com/SDAIAAcademy).
